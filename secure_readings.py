@@ -238,7 +238,7 @@ if __name__ == "__main__":
             run_device(args.device_id, args.temperatures)
     except KeyboardInterrupt:
         pass
-          except InvalidTag:
+        except InvalidTag:
         raise SystemExit("FAIL: encrypted record authentication failed")
     except InvalidSignature:
         raise SystemExit("FAIL: identity signature verification failed")
