@@ -1,0 +1,4 @@
+.local-iot/
+device_state/
+__pycache__/
+.venv/
